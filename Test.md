@@ -1,1 +1,1 @@
-This is test [link123](#Home)
+This is test [link123](https://github.com/DevarajRangannan/ping_server/wiki)
