@@ -1,8 +1,5 @@
 # Types of Software Documentation
 
-<span style="color:#ff5733">some *blue* text</span>.
-
-
 Software documentation can be broken down into several different categories or types. The types of documentation that you should create for a software system will depend on the audience and the intended use of the software. In general, it is a good idea to create documentation that provides all of the information that users need to effectively use and maintain the software.
 
 ![](https://static.helpjuice.com/helpjuice_production/uploads/upload/image/4752/3090840/1682475402989-Software%2BDocumentation.jpg)
