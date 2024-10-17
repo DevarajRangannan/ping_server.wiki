@@ -1,1 +1,1 @@
-Welcome to the ping_server wiki!
+Welcome to the ping_server wiki1!
